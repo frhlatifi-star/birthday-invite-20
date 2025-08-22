@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>دعوت‌نامه تولد ۲۰ سالگی</title>
+  <meta name="description" content="کارت دعوت دیجیتال، موزیکال و تعاملی برای تولد ۲۰ سالگی">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="scene">
+    <canvas id="confetti" aria-hidden="true"></canvas>
+
+    <!-- Cover -->
+    <button id="cover" class="elev-3" aria-label="برای باز کردن کارت ضربه بزنید">
+      <div class="seal">۲۰</div>
+      <div class="cover-text">
+        <div>Touch / Click</div>
+        <div>برای باز کردن کارت</div>
+      </div>
+    </button>
+
+    <!-- Card -->
+    <main id="card" class="card elev-4" aria-live="polite">
+      <div class="paper-texture"></div>
+
+      <header class="hero">
+        <div class="balloon" aria-hidden="true"></div>
+        <h1><span>دعوت به جشن</span><strong>۲۰ سالگی</strong></h1>
+        <p class="subtitle">با حضورتان شادی‌مان کامل می‌شود</p>
+      </header>
+
+      <section class="art">
+        <img src="assets/card-art.png" alt="تصویر هنری کارت دعوت" />
+        <div class="candle">
+          <div class="wick"></div>
+          <div class="flame"></div>
+          <div class="glow"></div>
+        </div>
+      </section>
+
+      <section class="details">
+        <ul>
+          <li><span>تاریخ:</span> جمعه ۲۳ آبان ۱۴۰۴</li>
+          <li><span>ساعت:</span> ۱۸:۳۰ تا ۲۱:۳۰</li>
+          <li><span>مکان:</span> کافه گالری روژ، سالن باغ</li>
+        </ul>
+        <p class="note">تم: نود و رزگلد • لطفاً لباس با طیف کرم/صورتی روشن</p>
+
+        <div class="cta-row">
+          <button id="rsvpBtn" class="btn primary">تأیید حضور</button>
+          <button id="calendarBtn" class="btn ghost">افزودن به تقویم</button>
+          <button id="shareBtn" class="btn ghost">اشتراک‌گذاری لینک</button>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <small>طراحی اختصاصی • قابل ویرایش • موزیکال</small>
+      </footer>
+    </main>
+  </div>
+
+  <audio id="music" preload="auto"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
